@@ -7,8 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run build` / `npm start` – production build and serve (also regenerates the PWA service worker)
 - `npm run lint` – ESLint (flat config in `eslint.config.mjs`)
 - `npm run cypress:open` – Cypress UI; E2E specs expect the dev server on http://localhost:3000.
-  There are no unit tests. Only `cypress/e2e/spec.cy.ts` is project-specific; the other specs under
-  `cypress/e2e/1-getting-started` and `2-advanced-examples` are Cypress scaffolding.
+  There are no unit tests; the only spec is `cypress/e2e/spec.cy.ts`.
 
 ## Architecture
 Personal portfolio site: Next.js App Router (v16), React 19, Tailwind v4, shadcn/ui (new-york style,
