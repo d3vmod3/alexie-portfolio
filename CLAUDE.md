@@ -26,5 +26,5 @@ add components via the `shadcn` CLI per `components.json`), GSAP animations, nex
 - **Root layout** (`src/app/layout.tsx`) wraps everything in `ThemeProvider` (class-based, default light)
   and renders `Nav` on every page.
 - **PWA**: `next.config.ts` wraps the config in `next-pwa`, active only when `NODE_ENV=production`.
-  `npm run build` rewrites `public/sw.js` and `public/workbox-*.js`, which are committed to git.
+  `npm run build` generates `public/sw.js` and `public/workbox-*.js`, which are gitignored.
   `RegisterSW` is currently commented out in the layout.
